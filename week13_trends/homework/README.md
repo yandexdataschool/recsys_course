@@ -6,7 +6,7 @@ The goal is to implement and compare different ways of constructing Semantic IDs
 By the end of the homework, you should understand how Semantic IDs can be used as compact, structured targets for generative retrieval, how collisions between items can be handled, and how different semantic ID construction methods affect recommendation quality.
 
 #### Submission
-Write code and conduct experiments in the [notebook](homework/homework.ipynb), submit via YSDA LMS. 
+Write code and conduct experiments in the [notebook](homework.ipynb), submit via YSDA LMS. 
 
 #### Author
 [Krasilnikov Aleksei](https://github.com/KrasilnikovAV)

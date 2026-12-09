@@ -1,4 +1,4 @@
-# Recommender systems course
+# minirec
 
 Hi!
 This block of homework assignments is about building a small recommender systems framework. While solving them, you will get to know a mini-framework for building the runtime of a recommender system.
